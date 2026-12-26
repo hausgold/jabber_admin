@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Upgraded the `webmock` gem to 6.0 and the `vcr` gem to 6.4 (#36)
 
 ### 3.1.0 (28 September 2026)
 
