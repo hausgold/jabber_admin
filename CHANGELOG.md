@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Added Ruby 4.1 support (#37)
 
 ### 3.2.0 (26 December 2026)
 
