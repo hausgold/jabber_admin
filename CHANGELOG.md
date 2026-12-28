@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#37)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.3.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#37](https://github.com/hausgold/jabber_admin/pull/37))
 
 ### 3.2.0 (26 December 2026)
 
